@@ -11,6 +11,20 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Re-test `LIMITED` and `INACTIVE` services and normalize unstable URLs.
 - Continue systematic country expansion.
 
+## [0.11.0] - 2026-12-04
+
+### Added
+- Ai2 Playground (Olmo) and Muse from Meta as UNVERIFIED conversational access points.
+- Official Muse Android listing, with rollout and installation limits documented.
+- RIMAI to the Peru research/deployment watchlist with PNUD and UNMSM sources, bringing it to 16 records.
+- Dated review and transport audit covering the 105 prior web entries.
+
+### Changed
+- Provider provenance now records Qwen4-Max full release, Gemini 4 Neon, GPT-6.2 Work/Codex preview and the DeepSeek application API announcement.
+- Follow-up evidence for Jeimy, Theus, CatIA and the Gnani playground.
+- Snapshot totals are 107 access points, 106 unique services, 50 country associations, 41 UNVERIFIED entries and 42 native/regional Android listings.
+- JSON/CSV, README, site snapshot, citation and dataset card synchronized.
+
 ## [0.10.0] - 2026-11-13
 
 ### Added

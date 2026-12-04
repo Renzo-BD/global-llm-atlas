@@ -2,11 +2,11 @@
 
 > **Discover conversational AI around the world — country by country, with evidence instead of hype.**
 
-[![Version](https://img.shields.io/badge/version-v0.10.0-blue)](CHANGELOG.md)
-![Access points](https://img.shields.io/badge/access%20points-105-2ea44f)
-![Unique services](https://img.shields.io/badge/unique%20services-104-56d7c5)
+[![Version](https://img.shields.io/badge/version-v0.11.0-blue)](CHANGELOG.md)
+![Access points](https://img.shields.io/badge/access%20points-107-2ea44f)
+![Unique services](https://img.shields.io/badge/unique%20services-106-56d7c5)
 ![Countries](https://img.shields.io/badge/country%20associations-50-7b61ff)
-![Android apps](https://img.shields.io/badge/verified%20Android%20apps-41-3ddc84)
+![Android apps](https://img.shields.io/badge/verified%20Android%20apps-42-3ddc84)
 ![Maintenance](https://img.shields.io/badge/check-weekly-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -31,14 +31,14 @@ Star Global LLM Atlas if you want to follow a dataset that aims to answer a dece
 
 > **Know a public conversational AI from a country we are missing?** Contributions with evidence are especially valuable.
 
-## 📍 Current snapshot — v0.10.0 + Android metadata
+## 📍 Current snapshot — v0.11.0 + Android metadata
 
 | Metric | Current dataset |
 |---|---:|
-| Access points | **105** (including 39 unverified candidates) |
-| Unique services | **104** (including 39 unverified candidates) |
+| Access points | **107** (including 41 unverified candidates) |
+| Unique services | **106** (including 41 unverified candidates) |
 | Country/project associations | **50** |
-| Verified native/regional Android apps | **41** |
+| Verified native/regional Android apps | **42** |
 | Installable-web/PWA Android experiences | **1 unique service** |
 | Integrated Android access | **2** (Duck.ai in DuckDuckGo and AI Mode in Google) |
 
@@ -46,6 +46,14 @@ The canonical service metadata includes service type, registration, text/image/v
 
 Android metadata follows the same uncertainty rule. Absence from `data/android.json` means **not independently verified**, not that Android support has been disproven.
 
+
+### v0.11.0 — December 4 evidence review
+
+Two source-backed entries join as **UNVERIFIED**: **Ai2 Playground (Olmo)** and **Muse from Meta**. Ai2's free English playground rendered its composer and consent dialog. Meta documents a free Muse tier and UK rollout, and its official Google Play listing adds one native Android record. Conversation testing and availability from Peru remain pending.
+
+The Peru research/deployment watchlist now has **16 records**, including **RIMAI (PNUD–UNMSM)** for electoral information in Spanish and Quechua. Updated provider notes cover Qwen4-Max, Gemini 4 Neon, GPT-6.2 Work/Codex preview and DeepSeek application APIs. All **105 previous web access points** received a transport check.
+
+[Read the dated evidence review and complete URL audit](reports/curation-v0.11.0-2026-12-04.md).
 
 ### v0.10.0 — Peru and Google Search review, November 13
 

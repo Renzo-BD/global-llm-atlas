@@ -1,8 +1,8 @@
 {
   "project": "Global LLM Atlas",
   "dimension": "android",
-  "version": "0.10.0",
-  "released": "2026-11-13",
+  "version": "0.11.0",
+  "released": "2026-12-04",
   "methodology": "Only Android availability backed by an official product/store/download source is listed. A verification date records source review, not APK installation, a security audit, successful login or availability in every country. Absence means not independently verified, never unsupported. Related non-conversational companion apps are excluded from conversational access counts.",
   "entries": [
     {
@@ -334,6 +334,14 @@
       "url": "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox",
       "verified": "2026-11-13",
       "note": "Google Search Help documents AI Mode within the Google app by Google LLC. Store and integration documentation reviewed. Installation and account access were not tested."
+    },
+    {
+      "id": "us-meta-muse",
+      "status": "native",
+      "distribution": "google-play",
+      "url": "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura",
+      "verified": "2026-12-04",
+      "note": "Current US Google Play listing names Muse from Meta by Meta Platforms, Inc., package com.facebook.aura and links muse.ai privacy. Official Meta newsroom confirms Android. Regional rollout applies. APK installation, signature, sign-in and availability in Peru untested."
     }
   ]
 }

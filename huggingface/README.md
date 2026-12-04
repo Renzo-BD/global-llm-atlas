@@ -27,7 +27,9 @@ This directory is **not** a benchmark, leaderboard or dataset of model weights. 
 
 ## Current snapshot
 
-Version **0.10.0** (2026-11-13) includes 105 access points, 104 unique services, 39 UNVERIFIED candidates and 50 country associations. Android metadata includes 41 native or regional app listings, one unique PWA service and two integrated services.
+Version **0.11.0** (2026-12-04) includes 107 access points, 106 unique services, 41 UNVERIFIED entries and 50 country associations. Android metadata includes 42 native or regional app listings, one unique PWA service and two integrated services.
+
+December 4: Ai2 Playground and Muse added as UNVERIFIED entries, official Muse Android listing added, and RIMAI documented in the Peru watchlist. See `reports/curation-v0.11.0-2026-12-04.md`.
 
 November 9: YachAIbot added after one successful anonymous Spanish conversation; Fanar and Poe added as source-reviewed candidates with official Android listings. Branding, exports and map coverage repaired. See `reports/curation-v0.9.0-2026-11-09.md`.
 
@@ -56,7 +58,7 @@ Copy `data/llms.csv`, `data/llms.json`, `data/android.csv` and `data/android.jso
 
 ## Limitations
 
-The atlas is incomplete and geographically uneven. Free tiers, access, branding, language support and regional restrictions can change rapidly. Thirty-nine candidate records were unverified at the 2026-11-13 snapshot; do not treat them as confirmed free-to-use services or proof of proprietary base models. No legal/model-owner claims should be inferred solely from country association.
+The atlas is incomplete and geographically uneven. Free tiers, access, branding, language support and regional restrictions can change rapidly. Forty-one candidate records were unverified at the 2026-12-04 snapshot; do not treat them as confirmed free-to-use services or proof of proprietary base models. No legal/model-owner claims should be inferred solely from country association.
 
 ## Responsible use and updates
 

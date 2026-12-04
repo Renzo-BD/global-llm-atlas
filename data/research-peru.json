@@ -1,9 +1,9 @@
 {
   "project": "Global LLM Atlas",
   "dimension": "peru-research-watchlist",
-  "version": "0.10.0",
-  "reviewed": "2026-11-13",
-  "scope_note": "Peru-associated research, adaptations, benchmarks and deployments tracked outside the main catalog. The November 13 review adds UNEBOT to the watchlist while its public conversation and model remain unverified.",
+  "version": "0.11.0",
+  "reviewed": "2026-12-04",
+  "scope_note": "Peru-associated research and institutional deployments tracked outside main access-point counts. December 4 adds RIMAI with PNUD and UNMSM primary sources. Public access and underlying model remain pending verification.",
   "entries": [
     {
       "id": "pe-yachay-slm-research",
@@ -248,6 +248,29 @@
         "https://www.une.edu.pe/uneweb/une-implementa-unebot-chatbot-institucional-basado-en-ia/",
         "https://www.une.edu.pe/uneweb/politica-y-objetivos-de-la-calidad/"
       ]
+    },
+    {
+      "id": "pe-rimai-electoral",
+      "name": "RIMAI / RimAI (PNUD–UNMSM)",
+      "association": "Peru; developed by PNUD with UNMSM MediaLab for electoral institutions",
+      "url": "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/",
+      "type": "institutional-multilingual-assistant",
+      "assessment": "PNUD announcement on November 30 and MediaLab article on December 1 describe an assistant for electoral communication teams, using official knowledge and supporting Spanish, Quechua Chanka and Quechua Collao. A public chat endpoint and underlying foundation-model identity were not established.",
+      "catalog_decision": "watchlist_only_public_chat_and_model_provenance_pending",
+      "sources": [
+        "https://www.undp.org/es/peru/noticias/rimai-inteligencia-artificial-para-ofrecer-informacion-electoral-en-quechua-chanka-y-quechua-collao",
+        "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/"
+      ],
+      "review_date": "2026-12-04",
+      "android_review": {
+        "review_date": "2026-12-04",
+        "result": "official_android_distribution_unverified",
+        "sources": [
+          "https://www.undp.org/es/peru/noticias/rimai-inteligencia-artificial-para-ofrecer-informacion-electoral-en-quechua-chanka-y-quechua-collao",
+          "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/"
+        ],
+        "note": "Announcements describe an institutional tool; no attributable Android store or APK distribution was established."
+      }
     }
   ]
 }

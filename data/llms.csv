@@ -104,3 +104,5 @@ qa-fanar,Fanar,https://chat.fanar.qa/,Qatar,Catar,QA,Asia,assistant,unknown,true
 us-poe,Poe,https://poe.com/,United States,Estados Unidos,US,North America,multi-model-platform,required,true,,,,,UNVERIFIED,2026-11-09,United States,,verified
 pe-promperu-planifica,Planifica Tu Viaje (PROMPERÚ),https://www.peru.travel/es,Peru,Perú,PE,South America,assistant,none,true,,,,,ACTIVE,2026-11-13,Peru,,verified
 us-google-search-ai-mode,Google Search AI Mode,https://www.google.com/ai,United States,Estados Unidos,US,North America,search-assistant,unknown,true,,,,true,UNVERIFIED,2026-11-13,United States,,verified
+us-ai2-playground,Ai2 Playground (Olmo),https://playground.allenai.org/,United States,Estados Unidos,US,North America,playground,unknown,true,,,,,UNVERIFIED,2026-12-04,United States,,verified
+us-meta-muse,Muse from Meta,https://muse.ai/,United States,Estados Unidos,US,North America,agent,required,true,,,,,UNVERIFIED,2026-12-04,United States,,verified

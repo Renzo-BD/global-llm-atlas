@@ -7,6 +7,6 @@ type: software
 license: MIT
 url: "https://renzo-bd.github.io/global-llm-atlas/"
 repository-code: "https://github.com/Renzo-BD/global-llm-atlas"
-version: "0.10.0"
-date-released: "2026-11-13"
+version: "0.11.0"
+date-released: "2026-12-04"
 abstract: "An interactive atlas and reusable dataset of public conversational LLM/MLLM access points, with country association, lifecycle, provenance and Android availability."

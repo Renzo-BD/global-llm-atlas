@@ -1,8 +1,8 @@
 {
   "project": "Global LLM Atlas",
-  "version": "0.10.0",
-  "released": "2026-11-13",
-  "scope_note": "November 13 review adds the Spanish-tested PROMPERÚ travel assistant and source-reviewed Google Search AI Mode. Updated provider model announcements and checked transport for the 103 existing access points.",
+  "version": "0.11.0",
+  "released": "2026-12-04",
+  "scope_note": "December 4 evidence review adds Ai2 Playground and Muse as UNVERIFIED entries, attributable Muse Android distribution, RIMAI in the Peru watchlist, provider announcements and transport checks for all 105 pre-existing web access points. Historical conversation-verification dates are retained for entries without a new conversation test.",
   "entries": [
     {
       "id": "de-textcortex",
@@ -305,7 +305,16 @@
       "duplicate_of": null,
       "country_confidence": "curator-verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "model_announcements": [
+          {
+            "model": "DeepSeek application API suite",
+            "announcement_date": "2026-11-13",
+            "source": "https://api-docs.deepseek.com/updates/",
+            "review_date": "2026-12-04",
+            "note": "Provider documents release of application APIs. The same changelog dates the Flash-1017 model update to October 17 and states web/app model upgrade. Application/API details do not establish current account quotas or a newly launched consumer service."
+          }
+        ]
       }
     },
     {
@@ -476,6 +485,13 @@
             "source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview",
             "review_date": "2026-11-13",
             "note": "Alibaba Cloud documents an API preview under Token Plan from November 11 through November 25, UTC+8. Free Qwen web-chat access was not verified."
+          },
+          {
+            "model": "Qwen4-Max",
+            "announcement_date": "2026-11-16",
+            "source": "https://qwen.ai/blog?id=qwen4-max",
+            "review_date": "2026-12-04",
+            "note": "Qwen/Alibaba documents the full release after the earlier preview. Provider lists API and QwenWork/QwenStudio routes. This review did not establish free consumer selection of Qwen4-Max."
           }
         ]
       }
@@ -1090,7 +1106,16 @@
       "duplicate_of": null,
       "country_confidence": "verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "model_announcements": [
+          {
+            "model": "GPT-6.2 Astra and Sol",
+            "announcement_date": "2026-11-17",
+            "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "review_date": "2026-12-04",
+            "note": "Official release notes document preview in ChatGPT Work and Codex desktop for Plus/Pro and eligible managed seats. Regular Chat retains existing choices. The base catalog entry still represents ChatGPT; these models are not asserted as free Chat defaults."
+          }
+        ]
       }
     },
     {
@@ -1190,6 +1215,13 @@
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
             "review_date": "2026-11-13",
             "note": "Google announced consumer access for AI Ultra subscribers and paid developer access via the API in AI Studio. Free conversational access to Carbon was not established."
+          },
+          {
+            "model": "Gemini 4 Neon",
+            "announcement_date": "2026-11-18",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "review_date": "2026-12-04",
+            "note": "Google documents consumer rollout to AI Pro and Ultra, plus developer paid-tier access. Availability and quotas in free consumer chat unverified."
           }
         ]
       }
@@ -1232,6 +1264,13 @@
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
             "review_date": "2026-11-13",
             "note": "Google announced consumer access for AI Ultra subscribers and paid developer access via the API in AI Studio. Free conversational access to Carbon was not established."
+          },
+          {
+            "model": "Gemini 4 Neon",
+            "announcement_date": "2026-11-18",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+            "review_date": "2026-12-04",
+            "note": "Official announcement lists the paid API tier and Pro/Ultra access in AI Studio. Model selection and account entitlements untested."
           }
         ]
       }
@@ -2131,6 +2170,15 @@
             "https://jeimy.ai/chat"
           ],
           "note": "Publisher advertises free limited Colibrí and browser access on mobile. The tracked /app route returned 200. Independent conversation and official native Android distribution remain unverified."
+        },
+        "access_followup_2026_12_04": {
+          "review_date": "2026-12-04",
+          "sources": [
+            "https://jeimy.ai/",
+            "https://jeimy.ai/chat",
+            "https://jeimy.ai/terminos"
+          ],
+          "note": "Publisher still describes limited daily free Colibrí with account registration, plus paid Águila/Apu tiers. /app returned HTTP 200. Presentation content and a working authenticated conversation remain separate evidence; independent model training and official Android app remain unverified."
         }
       }
     },
@@ -2194,7 +2242,14 @@
           "https://www.gnani.ai/artha-sovereign-ai",
           "https://www.gnani.ai/ja-jp/resources/research/evon-v3-3-building-sovereign-llms-for-indian-languages"
         ],
-        "note": "Official playground for Evon v3.3; technical documentation identifies NVIDIA Nemotron 3 Nano 30B-A3B as backbone with continued pretraining and post-training. Free tier and successful conversation not independently tested."
+        "note": "Official playground for Evon v3.3; technical documentation identifies NVIDIA Nemotron 3 Nano 30B-A3B as backbone with continued pretraining and post-training. Free tier and successful conversation not independently tested.",
+        "access_followup_2026_12_04": {
+          "review_date": "2026-12-04",
+          "sources": [
+            "https://playground.gnani.ai/"
+          ],
+          "note": "Automated request returned HTTP 404. A single transport result does not establish service discontinuation; conversation and official replacement access remain pending."
+        }
       }
     },
     {
@@ -2533,6 +2588,13 @@
             "https://catalogoia.servicios.gob.pe/catia"
           ],
           "note": "HTTP request again ended at /acceso-restringido. The 200 response is a restricted-access page."
+        },
+        "access_followup_2026_12_04": {
+          "review_date": "2026-12-04",
+          "sources": [
+            "https://catalogoia.servicios.gob.pe/catia"
+          ],
+          "note": "Transport review again followed a redirect to /acceso-restringido. The resulting 200 response represents a restricted page."
         }
       }
     },
@@ -2996,6 +3058,14 @@
             "https://theus.pe/precios/"
           ],
           "note": "Publisher continues to advertise a limited Free plan. The homepage responded with HTTP 200. Authenticated chat usability and a dedicated Android app remain unverified."
+        },
+        "access_followup_2026_12_04": {
+          "review_date": "2026-12-04",
+          "sources": [
+            "https://theus.pe/",
+            "https://theus.pe/precios/"
+          ],
+          "note": "Homepage returned HTTP 200 and publisher pricing was retrievable. Published desktop and CLI downloads remain distinct from attributable Android distribution. Authenticated conversation untested."
         }
       }
     },
@@ -3528,6 +3598,104 @@
             "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox"
           ],
           "note": "Google documents AI Mode in the Google app on Android. The official listing is published by Google LLC. Installation and account availability were not tested."
+        }
+      }
+    },
+    {
+      "id": "us-ai2-playground",
+      "name": "Ai2 Playground (Olmo)",
+      "url": "https://playground.allenai.org/",
+      "country": "United States",
+      "country_es": "Estados Unidos",
+      "iso2": "US",
+      "continent": "North America",
+      "service_type": "playground",
+      "registration": "unknown",
+      "capabilities": {
+        "text": true,
+        "image": null,
+        "voice": null,
+        "files": null,
+        "web_search": null
+      },
+      "status": "UNVERIFIED",
+      "last_manual_verification": "2026-12-04",
+      "operator_country": "United States",
+      "duplicate_of": null,
+      "country_confidence": "verified",
+      "provenance": {
+        "scope": "official_sources_and_browser_interface_review",
+        "review_date": "2026-12-04",
+        "sources": [
+          "https://playground.allenai.org/",
+          "https://allenai.org/olmo",
+          "https://allenai.org/blog/olmo3"
+        ],
+        "note": "Ai2 links its English conversational playground from the Olmo page. Chrome rendered Olmo 3.1 32B Instruct, a free scientific/educational tool notice, an optional login link and a mandatory Terms of Use & Data Consent dialog. The dialog was left unaccepted and no prompt was submitted. This record catalogs an existing research service; the Olmo 3 announcement is dated November 20, 2025.",
+        "access_review": {
+          "review_date": "2026-12-04",
+          "result": "composer_and_consent_dialog_observed_conversation_pending"
+        },
+        "android_review": {
+          "review_date": "2026-12-04",
+          "result": "no_attributable_official_android_distribution_verified",
+          "sources": [
+            "https://playground.allenai.org/",
+            "https://allenai.org/olmo"
+          ],
+          "note": "Reviewed publisher web sources and targeted store discovery. No matching official native app or installed PWA verified."
+        }
+      }
+    },
+    {
+      "id": "us-meta-muse",
+      "name": "Muse from Meta",
+      "url": "https://muse.ai/",
+      "country": "United States",
+      "country_es": "Estados Unidos",
+      "iso2": "US",
+      "continent": "North America",
+      "service_type": "agent",
+      "registration": "required",
+      "capabilities": {
+        "text": true,
+        "image": null,
+        "voice": null,
+        "files": null,
+        "web_search": null
+      },
+      "status": "UNVERIFIED",
+      "last_manual_verification": "2026-12-04",
+      "operator_country": "United States",
+      "duplicate_of": null,
+      "country_confidence": "verified",
+      "provenance": {
+        "scope": "official_source_review_pending_conversation",
+        "review_date": "2026-12-04",
+        "sources": [
+          "https://muse.ai/",
+          "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "https://www.meta.com/help/superintelligence/1331373868832401/",
+          "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura"
+        ],
+        "note": "Meta documents English conversational web access and a free tier, with optional paid subscriptions. The November 23 announcement establishes UK rollout for adults, in addition to the earlier US launch. The entry opens account creation/sign-in. No authenticated conversation or availability from Peru tested. Muse is recorded as its own agent service alongside Meta AI.",
+        "access_conditions": {
+          "minimum_age": 18,
+          "confirmed_launch_markets": [
+            "US",
+            "GB"
+          ],
+          "peru_access": "unverified",
+          "source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+        },
+        "android_review": {
+          "review_date": "2026-12-04",
+          "result": "official_google_play_listing_verified",
+          "sources": [
+            "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+            "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura"
+          ],
+          "note": "The current US Google Play listing is Muse from Meta, package com.facebook.aura, by Meta Platforms, Inc.; its privacy policy links muse.ai. Meta newsroom also confirms Android distribution. APK installation, signatures, login and availability in Peru untested."
         }
       }
     }
