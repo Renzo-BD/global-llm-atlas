@@ -27,7 +27,9 @@ This directory is **not** a benchmark, leaderboard or dataset of model weights. 
 
 ## Current snapshot
 
-Version **0.11.0** (2026-12-04) includes 107 access points, 106 unique services, 41 UNVERIFIED entries and 50 country associations. Android metadata includes 42 native or regional app listings, one unique PWA service and two integrated services.
+Version **0.12.0** (2026-12-09) includes 108 access points, 107 unique services, 42 UNVERIFIED entries and 50 country associations. Android metadata includes 42 native or regional app listings, one unique PWA service and two integrated services.
+
+December 9: OpenRouter Chat Playground added as UNVERIFIED; provider, Android and Peru evidence refreshed; 107 previous web access points audited. See `reports/curation-v0.12.0-2026-12-09.md`.
 
 December 4: Ai2 Playground and Muse added as UNVERIFIED entries, official Muse Android listing added, and RIMAI documented in the Peru watchlist. See `reports/curation-v0.11.0-2026-12-04.md`.
 
@@ -58,7 +60,7 @@ Copy `data/llms.csv`, `data/llms.json`, `data/android.csv` and `data/android.jso
 
 ## Limitations
 
-The atlas is incomplete and geographically uneven. Free tiers, access, branding, language support and regional restrictions can change rapidly. Forty-one candidate records were unverified at the 2026-12-04 snapshot; do not treat them as confirmed free-to-use services or proof of proprietary base models. No legal/model-owner claims should be inferred solely from country association.
+The atlas is incomplete and geographically uneven. Free tiers, access, branding, language support and regional restrictions can change rapidly. Forty-two candidate records were unverified at the 2026-12-09 snapshot; do not treat them as confirmed free-to-use services or proof of proprietary base models. No legal/model-owner claims should be inferred solely from country association.
 
 ## Responsible use and updates
 

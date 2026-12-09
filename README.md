@@ -2,9 +2,9 @@
 
 > **Discover conversational AI around the world — country by country, with evidence instead of hype.**
 
-[![Version](https://img.shields.io/badge/version-v0.11.0-blue)](CHANGELOG.md)
-![Access points](https://img.shields.io/badge/access%20points-107-2ea44f)
-![Unique services](https://img.shields.io/badge/unique%20services-106-56d7c5)
+[![Version](https://img.shields.io/badge/version-v0.12.0-blue)](CHANGELOG.md)
+![Access points](https://img.shields.io/badge/access%20points-108-2ea44f)
+![Unique services](https://img.shields.io/badge/unique%20services-107-56d7c5)
 ![Countries](https://img.shields.io/badge/country%20associations-50-7b61ff)
 ![Android apps](https://img.shields.io/badge/verified%20Android%20apps-42-3ddc84)
 ![Maintenance](https://img.shields.io/badge/check-weekly-orange)
@@ -31,12 +31,12 @@ Star Global LLM Atlas if you want to follow a dataset that aims to answer a dece
 
 > **Know a public conversational AI from a country we are missing?** Contributions with evidence are especially valuable.
 
-## 📍 Current snapshot — v0.11.0 + Android metadata
+## 📍 Current snapshot — v0.12.0 + Android metadata
 
 | Metric | Current dataset |
 |---|---:|
-| Access points | **107** (including 41 unverified candidates) |
-| Unique services | **106** (including 41 unverified candidates) |
+| Access points | **108** (including 42 unverified candidates) |
+| Unique services | **107** (including 42 unverified candidates) |
 | Country/project associations | **50** |
 | Verified native/regional Android apps | **42** |
 | Installable-web/PWA Android experiences | **1 unique service** |
@@ -46,6 +46,16 @@ The canonical service metadata includes service type, registration, text/image/v
 
 Android metadata follows the same uncertainty rule. Absence from `data/android.json` means **not independently verified**, not that Android support has been disproven.
 
+
+### v0.12.0 — December 9 evidence review
+
+**OpenRouter Chat Playground** joins as **UNVERIFIED**, with publisher-documented free web chat and rate limits. Its English landing page was inspected; no authenticated conversation was completed. Compatible third-party mobile clients are not counted as an official native OpenRouter app.
+
+Updated evidence covers **Muse EU rollout and Ember 1.1**, **Nano Banana 3**, **Qwen4-35B-A3B**, **MiniMax M4** and ChatGPT product changes. Model announcements and developer promotions do not automatically establish free consumer model access. Muse's official Android listing was re-reviewed; the native/regional total stays **42**.
+
+All **107 prior web access points** received transport checks: **93 HTTP 200**, 12 other HTTP responses and two timeouts. Peru follow-ups retain 16 watchlist records. CatIA remains restricted; Jeimy and Theus advertise limited free plans, with current conversation tests pending.
+
+[Read the December 9 evidence review and complete URL audit](reports/curation-v0.12.0-2026-12-09.md).
 
 ### v0.11.0 — December 4 evidence review
 

@@ -1,9 +1,9 @@
 {
   "project": "Global LLM Atlas",
   "dimension": "peru-research-watchlist",
-  "version": "0.11.0",
-  "reviewed": "2026-12-04",
-  "scope_note": "Peru-associated research and institutional deployments tracked outside main access-point counts. December 4 adds RIMAI with PNUD and UNMSM primary sources. Public access and underlying model remain pending verification.",
+  "version": "0.12.0",
+  "reviewed": "2026-12-09",
+  "scope_note": "Peru-associated research and institutional deployments tracked outside main access-point counts. December 9 follows up RIMAI, Jeimy, Theus and CatIA. Sixteen watchlist records are retained; this review did not establish another qualifying public free chat or a Peruvian foundation-model training claim.",
   "entries": [
     {
       "id": "pe-yachay-slm-research",
@@ -270,6 +270,11 @@
           "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/"
         ],
         "note": "Announcements describe an institutional tool; no attributable Android store or APK distribution was established."
+      },
+      "followup_2026_12_09": {
+        "review_date": "2026-12-09",
+        "source": "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/",
+        "note": "UNMSM source reviewed again. It describes an electoral communication support tool. A public chat endpoint, underlying model identity and attributable Android distribution remain unverified."
       }
     }
   ]

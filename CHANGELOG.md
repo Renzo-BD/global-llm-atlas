@@ -11,6 +11,19 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Re-test `LIMITED` and `INACTIVE` services and normalize unstable URLs.
 - Continue systematic country expansion.
 
+## [0.12.0] - 2026-12-09
+
+### Added
+- OpenRouter Chat Playground as an UNVERIFIED multi-model access point, with official free-chat and operator evidence.
+- December 9 review with the complete 107-entry transport audit and a deferred Karnak Chat assessment.
+
+### Changed
+- Updated Muse EU rollout and Android listing evidence, plus Ember 1.1 developer-promotion notes.
+- Added source reviews for Nano Banana 3, Qwen4-35B-A3B, MiniMax M4 and ChatGPT product changes.
+- Followed up Jeimy, Theus, CatIA and RIMAI while retaining 16 Peru watchlist records.
+- Snapshot now includes 108 access points, 107 unique services, 42 UNVERIFIED entries and 50 country associations; native/regional Android listings remain 42.
+- Synchronized JSON/CSV, site snapshot, citation and dataset card; linked the current curation report from the site footer.
+
 ## [0.11.0] - 2026-12-04
 
 ### Added

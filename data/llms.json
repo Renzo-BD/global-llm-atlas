@@ -1,8 +1,8 @@
 {
   "project": "Global LLM Atlas",
-  "version": "0.11.0",
-  "released": "2026-12-04",
-  "scope_note": "December 4 evidence review adds Ai2 Playground and Muse as UNVERIFIED entries, attributable Muse Android distribution, RIMAI in the Peru watchlist, provider announcements and transport checks for all 105 pre-existing web access points. Historical conversation-verification dates are retained for entries without a new conversation test.",
+  "version": "0.12.0",
+  "released": "2026-12-09",
+  "scope_note": "December 9 review adds the existing OpenRouter Chat Playground as UNVERIFIED; updates Muse EU rollout and Android source review, Nano Banana 3, Qwen4-35B-A3B, MiniMax M4 and ChatGPT product notes; follows up Peru and audits all 107 prior web access points. Source review is distinct from a successful conversation.",
   "entries": [
     {
       "id": "de-textcortex",
@@ -452,7 +452,15 @@
       "duplicate_of": null,
       "country_confidence": "curator-verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "model_announcements": [
+          {
+            "model": "MiniMax M4",
+            "review_date": "2026-12-09",
+            "source": "https://www.minimax.io/blog/m4",
+            "note": "Official research page describes a natively multimodal model with 1M context and links API and MiniMax Code access. It states open weights will follow safety evaluations. Free consumer entitlement, model selection and a completed public weight release were not established by this review."
+          }
+        ]
       }
     },
     {
@@ -492,6 +500,14 @@
             "source": "https://qwen.ai/blog?id=qwen4-max",
             "review_date": "2026-12-04",
             "note": "Qwen/Alibaba documents the full release after the earlier preview. Provider lists API and QwenWork/QwenStudio routes. This review did not establish free consumer selection of Qwen4-Max."
+          },
+          {
+            "model": "Qwen4-35B-A3B",
+            "announcement_date": "2026-12-04",
+            "review_date": "2026-12-09",
+            "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "additional_source": "https://huggingface.co/blog/qwen4",
+            "note": "Official Qwen model card publishes Apache-2.0 weights and a December 7 MTP-module update; main weights remain unchanged. Hugging Face day-zero integration post is dated December 4. Download/API availability does not verify free selection in Qwen consumer chat."
           }
         ]
       }
@@ -1115,7 +1131,12 @@
             "review_date": "2026-12-04",
             "note": "Official release notes document preview in ChatGPT Work and Codex desktop for Plus/Pro and eligible managed seats. Regular Chat retains existing choices. The base catalog entry still represents ChatGPT; these models are not asserted as free Chat defaults."
           }
-        ]
+        ],
+        "product_followup_2026_12_09": {
+          "review_date": "2026-12-09",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "note": "December 8 notes introduce email for dots on Pro/Business with Enterprise admin opt-in during preview. December 4 notes announce Composer predictions for eligible Pro users. These are product/plan updates, not new free model access points."
+        }
       }
     },
     {
@@ -1222,6 +1243,13 @@
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
             "review_date": "2026-12-04",
             "note": "Google documents consumer rollout to AI Pro and Ultra, plus developer paid-tier access. Availability and quotas in free consumer chat unverified."
+          },
+          {
+            "model": "Nano Banana 3",
+            "announcement_date": "2026-12-08",
+            "review_date": "2026-12-09",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "note": "Google announces image generation/editing rollout in the consumer Gemini app, with age/product conditions. No image-generation test or account quota check performed."
           }
         ]
       }
@@ -1271,6 +1299,13 @@
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
             "review_date": "2026-12-04",
             "note": "Official announcement lists the paid API tier and Pro/Ultra access in AI Studio. Model selection and account entitlements untested."
+          },
+          {
+            "model": "Nano Banana 3",
+            "announcement_date": "2026-12-08",
+            "review_date": "2026-12-09",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "note": "Google documents access in AI Studio with a paid API key or eligible Pro/Ultra subscription. No free AI Studio entitlement or model selection test established."
           }
         ]
       }
@@ -2179,6 +2214,14 @@
             "https://jeimy.ai/terminos"
           ],
           "note": "Publisher still describes limited daily free Colibrí with account registration, plus paid Águila/Apu tiers. /app returned HTTP 200. Presentation content and a working authenticated conversation remain separate evidence; independent model training and official Android app remain unverified."
+        },
+        "access_followup_2026_12_09": {
+          "review_date": "2026-12-09",
+          "sources": [
+            "https://jeimy.ai/",
+            "https://jeimy.ai/app"
+          ],
+          "note": "Publisher still advertises S/0 Colibrí with limited daily use. /app returned HTTP 200. Independent conversation, underlying model training and official native Android distribution remain unverified."
         }
       }
     },
@@ -2249,6 +2292,13 @@
             "https://playground.gnani.ai/"
           ],
           "note": "Automated request returned HTTP 404. A single transport result does not establish service discontinuation; conversation and official replacement access remain pending."
+        },
+        "access_followup_2026_12_09": {
+          "review_date": "2026-12-09",
+          "sources": [
+            "https://playground.gnani.ai/"
+          ],
+          "note": "Automated GET again returned HTTP 404. No lifecycle change inferred from this transport observation."
         }
       }
     },
@@ -2595,6 +2645,13 @@
             "https://catalogoia.servicios.gob.pe/catia"
           ],
           "note": "Transport review again followed a redirect to /acceso-restringido. The resulting 200 response represents a restricted page."
+        },
+        "access_followup_2026_12_09": {
+          "review_date": "2026-12-09",
+          "sources": [
+            "https://catalogoia.servicios.gob.pe/catia"
+          ],
+          "note": "The request again redirected to /acceso-restringido. The visible page states temporary access for authorized people only. HTTP 200 is not public conversational access."
         }
       }
     },
@@ -3066,6 +3123,14 @@
             "https://theus.pe/precios/"
           ],
           "note": "Homepage returned HTTP 200 and publisher pricing was retrievable. Published desktop and CLI downloads remain distinct from attributable Android distribution. Authenticated conversation untested."
+        },
+        "access_followup_2026_12_09": {
+          "review_date": "2026-12-09",
+          "sources": [
+            "https://theus.pe/precios/",
+            "https://theus.pe/"
+          ],
+          "note": "Publisher documents a card-free limited Free plan with 5-hour and 7-day windows. Desktop and CLI distribution do not verify a native Android app. Homepage returned HTTP 200; authenticated conversation remains untested."
         }
       }
     },
@@ -3588,6 +3653,13 @@
             "source": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
             "review_date": "2026-11-13",
             "note": "Google announced Hydrogen for standard Search AI Mode. Model selection and account entitlements were not tested."
+          },
+          {
+            "model": "Nano Banana 3",
+            "announcement_date": "2026-12-08",
+            "review_date": "2026-12-09",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "note": "Google lists Search among Nano Banana 3 rollout surfaces. This is not a test of availability inside the tracked AI Mode experience or a new public chat service."
           }
         ],
         "android_review": {
@@ -3689,13 +3761,80 @@
           "source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
         },
         "android_review": {
-          "review_date": "2026-12-04",
+          "review_date": "2026-12-09",
           "result": "official_google_play_listing_verified",
           "sources": [
             "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-            "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura"
+            "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura",
+            "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
           ],
-          "note": "The current US Google Play listing is Muse from Meta, package com.facebook.aura, by Meta Platforms, Inc.; its privacy policy links muse.ai. Meta newsroom also confirms Android distribution. APK installation, signatures, login and availability in Peru untested."
+          "note": "Official Google Play listing and December 7 EU rollout reviewed. Listing updated December 5. Regional entitlement, installation, signature and use from Peru remain untested."
+        },
+        "regional_rollout_2026_12_07": {
+          "announcement_date": "2026-12-07",
+          "review_date": "2026-12-09",
+          "announced_region": "European Union",
+          "source": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "note": "Meta announces access for adults 18+ on web, Android, iOS and WhatsApp, with a free tier and optional paid plans. This extends the earlier US/UK rollout. Account access and conversation from Peru remain untested."
+        },
+        "model_announcements": [
+          {
+            "model": "Muse Ember 1.1",
+            "announcement_date": "2026-12-08",
+            "review_date": "2026-12-09",
+            "source": "https://research.meta.ai/blog/muse-ember-1-1",
+            "additional_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+            "note": "Research publication is dated December 8; developer blog is dated December 7. Meta documents Muse Code and Meta Model API availability with promotional free use through December 15. This does not establish Ember 1.1 as the model serving the consumer Muse chat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "us-openrouter-chat",
+      "name": "OpenRouter Chat Playground",
+      "url": "https://openrouter.ai/chat",
+      "country": "United States",
+      "country_es": "Estados Unidos",
+      "iso2": "US",
+      "continent": "North America",
+      "service_type": "multi-model-platform",
+      "registration": "required",
+      "capabilities": {
+        "text": true,
+        "image": null,
+        "voice": null,
+        "files": null,
+        "web_search": null
+      },
+      "status": "UNVERIFIED",
+      "last_manual_verification": "2026-12-09",
+      "operator_country": "United States",
+      "duplicate_of": null,
+      "country_confidence": "verified",
+      "provenance": {
+        "scope": "official_sources_and_browser_interface_review",
+        "review_date": "2026-12-09",
+        "sources": [
+          "https://openrouter.ai/chat",
+          "https://openrouter.ai/pricing",
+          "https://openrouter.ai/docs/cookbook/get-started/free-models-router-playground",
+          "https://openrouter.ai/collections/free-models/",
+          "https://openrouter.ai/terms-of-service-enterprise"
+        ],
+        "note": "Existing English-language comparison/chat platform newly cataloged here. Official pricing documents free chat/API access and a 50-request daily limit; the guide explicitly uses free models in the web playground. Live browser showed the English chat landing page with Sign in/Sign up and no composer in the unauthenticated view. No login, model selection or prompt was submitted. US association is supported by the operator legal document. Model-dependent features remain unknown.",
+        "free_access_review": {
+          "review_date": "2026-12-09",
+          "result": "publisher_documented_free_chat_models_not_conversation_tested",
+          "note": "Free :free variants require no credit purchase and have rate limits. The current general pricing table lists 50 requests/day; availability is provider/model dependent."
+        },
+        "android_review": {
+          "review_date": "2026-12-09",
+          "result": "no_attributable_official_android_distribution_verified",
+          "sources": [
+            "https://openrouter.ai/works-with-openrouter",
+            "https://openrouter.ai/chat"
+          ],
+          "note": "Official compatible-app directory lists third-party Android clients such as Chatbox. These are not a publisher-owned OpenRouter app and were not added as its native Android distribution."
         }
       }
     }
