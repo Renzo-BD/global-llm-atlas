@@ -11,6 +11,20 @@ The project follows [Semantic Versioning](https://semver.org/).
 - Re-test `LIMITED` and `INACTIVE` services and normalize unstable URLs.
 - Continue systematic country expansion.
 
+## [0.13.0] - 2026-12-26
+
+### Added
+- Talk by Theus (Peru) as an UNVERIFIED service, with publisher-documented PWA installation.
+- Lumen to the separate Peru model-provenance watchlist, now 17 records.
+- December 26 evidence review and complete transport audit of 108 previous web URLs and 46 Android URLs.
+
+### Changed
+- Theus Chat now links directly to its account/chat entry; guest-trial evidence is documented separately.
+- Updated Claude 5.6, Gemini Helium/agent, GPT-6.3 Astra/Live 1.2, DeepSeek Flash 1214, Kimi K3.2 Flash, Mistral 5 and Muse Brazil evidence.
+- Re-reviewed seven official Android distributions; excluded the unavailable You.com Play URL from current metadata and preserved its historical record in the report.
+- Snapshot: 109 access points, 108 unique services, 50 country associations, 43 UNVERIFIED entries, 41 native/regional Android listings and two unique PWAs.
+- Synchronized exports, citation, dataset card and current site notices, including the Peru panel.
+
 ## [0.12.0] - 2026-12-09
 
 ### Added

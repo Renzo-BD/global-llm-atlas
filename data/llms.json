@@ -1,8 +1,8 @@
 {
   "project": "Global LLM Atlas",
-  "version": "0.12.0",
-  "released": "2026-12-09",
-  "scope_note": "December 9 review adds the existing OpenRouter Chat Playground as UNVERIFIED; updates Muse EU rollout and Android source review, Nano Banana 3, Qwen4-35B-A3B, MiniMax M4 and ChatGPT product notes; follows up Peru and audits all 107 prior web access points. Source review is distinct from a successful conversation.",
+  "version": "0.13.0",
+  "released": "2026-12-26",
+  "scope_note": "December 26 review adds Talk by Theus as an UNVERIFIED Peru service and its publisher-documented PWA; updates provider announcements, Brazil rollout evidence, Peru access and the direct Theus chat URL. All 108 prior web and 46 prior Android URLs received transport checks. No new successful conversation is claimed.",
   "entries": [
     {
       "id": "de-textcortex",
@@ -313,6 +313,13 @@
             "source": "https://api-docs.deepseek.com/updates/",
             "review_date": "2026-12-04",
             "note": "Provider documents release of application APIs. The same changelog dates the Flash-1017 model update to October 17 and states web/app model upgrade. Application/API details do not establish current account quotas or a newly launched consumer service."
+          },
+          {
+            "model": "DeepSeek V4.1 Flash 1214",
+            "review_date": "2026-12-26",
+            "source": "https://api-docs.deepseek.com/updates/",
+            "note": "Provider documents a December 14 update across web, app and API. December 25 image search is an API announcement; no consumer feature flag changed without testing.",
+            "announcement_date": "2026-12-14"
           }
         ]
       }
@@ -400,7 +407,16 @@
       "duplicate_of": null,
       "country_confidence": "verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "model_announcements": [
+          {
+            "model": "Kimi K3.2 Flash",
+            "review_date": "2026-12-26",
+            "source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+            "note": "Official blog and December 25 weekly update document web/mobile/Work/Code rollout; API and weights are described as forthcoming. Free membership access and model selection were not tested.",
+            "additional_source": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-22"
+          }
+        ]
       }
     },
     {
@@ -740,6 +756,13 @@
             "source": "https://mistral.ai/news/mistral-large-4-oss/",
             "review_date": "2026-11-09",
             "note": "Publisher now announces open weights, superseding the October 16 pending-release finding. This does not establish the model selected in the consumer chat; no inference or weight download performed."
+          },
+          {
+            "model": "Mistral 5 Nano and Flash",
+            "review_date": "2026-12-26",
+            "source": "https://mistral.ai/news/mistral-5/",
+            "note": "Provider documents open-weight previews, API availability and access for paid Vibe users. No free Vibe entitlement or conversation verified.",
+            "announcement_date": "2026-12-17"
           }
         ],
         "branding_review_2026_11_09": {
@@ -1130,12 +1153,31 @@
             "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
             "review_date": "2026-12-04",
             "note": "Official release notes document preview in ChatGPT Work and Codex desktop for Plus/Pro and eligible managed seats. Regular Chat retains existing choices. The base catalog entry still represents ChatGPT; these models are not asserted as free Chat defaults."
+          },
+          {
+            "model": "GPT-6.3 Astra",
+            "review_date": "2026-12-26",
+            "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "note": "OpenAI documents staged rollout to eligible paid accounts. Free ChatGPT access does not establish free access to Astra.",
+            "announcement_date": "2026-12-11"
+          },
+          {
+            "model": "Live 1.2",
+            "review_date": "2026-12-26",
+            "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "note": "OpenAI documents audio-only Free/Go access; camera/screen sharing is specified for eligible paid accounts in mobile apps. No voice test performed.",
+            "announcement_date": "2026-12-18"
           }
         ],
         "product_followup_2026_12_09": {
           "review_date": "2026-12-09",
           "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
           "note": "December 8 notes introduce email for dots on Pro/Business with Enterprise admin opt-in during preview. December 4 notes announce Composer predictions for eligible Pro users. These are product/plan updates, not new free model access points."
+        },
+        "product_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "note": "Release notes include December 15 unified Chat/Work rollout and email for Plus dots, and December 23 sound generation for paid plans. Product changes are recorded within the existing service."
         }
       }
     },
@@ -1162,7 +1204,16 @@
       "duplicate_of": null,
       "country_confidence": "verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "model_announcements": [
+          {
+            "model": "Claude Opus 5.6 and Sonnet 5.6",
+            "review_date": "2026-12-26",
+            "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "note": "Anthropic names Sonnet 5.6 as the Free-plan default; both models are available on paid plans. Source review only; no account entitlement or conversation retest.",
+            "announcement_date": "2026-12-21"
+          }
+        ]
       }
     },
     {
@@ -1250,8 +1301,27 @@
             "review_date": "2026-12-09",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             "note": "Google announces image generation/editing rollout in the consumer Gemini app, with age/product conditions. No image-generation test or account quota check performed."
+          },
+          {
+            "model": "Gemini Helium",
+            "review_date": "2026-12-26",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "note": "Google documents consumer availability, with automatic selection for free users when appropriate. Manual selection and account quotas were not tested.",
+            "announcement_date": "2026-12-18"
           }
-        ]
+        ],
+        "agent_rollout_2026_12_14": {
+          "announcement_date": "2026-12-14",
+          "review_date": "2026-12-26",
+          "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "announced_markets": [
+            "US",
+            "CA",
+            "AU",
+            "KR"
+          ],
+          "note": "Google announces a free Agent tab in four initial markets and mobile Live upgrades in supported regions. The four-market launch is not evidence of access from Peru. No additional service counted."
+        }
       }
     },
     {
@@ -1306,6 +1376,13 @@
             "review_date": "2026-12-09",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             "note": "Google documents access in AI Studio with a paid API key or eligible Pro/Ultra subscription. No free AI Studio entitlement or model selection test established."
+          },
+          {
+            "model": "Gemini Helium",
+            "review_date": "2026-12-26",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "note": "Google documents developer availability in AI Studio/API; account access, billing and model selection were not independently tested.",
+            "announcement_date": "2026-12-18"
           }
         ]
       }
@@ -1628,7 +1705,16 @@
       "duplicate_of": null,
       "country_confidence": "curator-verified",
       "provenance": {
-        "scope": "curator_html_seed"
+        "scope": "curator_html_seed",
+        "android_review_2026_12_26": {
+          "review_date": "2026-12-26",
+          "result": "previous_store_url_not_found",
+          "sources": [
+            "https://play.google.com/store/apps/details?id=com.you.browser",
+            "https://you.com/download-mobile"
+          ],
+          "note": "Previous Play URL returned 404 and the browser displayed Not Found. Publisher download route led to sign-in; no current replacement verified. Removed this unverified-current distribution from counted Android metadata, preserving its historical record in the release report. Web lifecycle unchanged."
+        }
       }
     },
     {
@@ -2222,6 +2308,14 @@
             "https://jeimy.ai/app"
           ],
           "note": "Publisher still advertises S/0 Colibrí with limited daily use. /app returned HTTP 200. Independent conversation, underlying model training and official native Android distribution remain unverified."
+        },
+        "access_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "sources": [
+            "https://jeimy.ai/",
+            "https://jeimy.ai/app"
+          ],
+          "note": "Publisher continues to advertise limited free Colibrí. /app returned HTTP 200. Successful conversation, independent model provenance and official native Android distribution remain unverified."
         }
       }
     },
@@ -2299,6 +2393,13 @@
             "https://playground.gnani.ai/"
           ],
           "note": "Automated GET again returned HTTP 404. No lifecycle change inferred from this transport observation."
+        },
+        "access_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "sources": [
+            "https://playground.gnani.ai/"
+          ],
+          "note": "Automated GET again returned HTTP 404. A transport result does not establish discontinuation."
         }
       }
     },
@@ -2652,6 +2753,13 @@
             "https://catalogoia.servicios.gob.pe/catia"
           ],
           "note": "The request again redirected to /acceso-restringido. The visible page states temporary access for authorized people only. HTTP 200 is not public conversational access."
+        },
+        "access_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "sources": [
+            "https://catalogoia.servicios.gob.pe/catia"
+          ],
+          "note": "Tracked URL again redirects to an authorized-access restriction page. HTTP 200 is a restricted landing page."
         }
       }
     },
@@ -3058,14 +3166,14 @@
     },
     {
       "id": "pe-theus",
-      "name": "Theus",
-      "url": "https://theus.pe/",
+      "name": "Theus Chat",
+      "url": "https://chat.theus.pe/chat/",
       "country": "Peru",
       "country_es": "Perú",
       "iso2": "PE",
       "continent": "South America",
       "service_type": "multi-model-platform",
-      "registration": "optional",
+      "registration": "required",
       "capabilities": {
         "text": true,
         "image": null,
@@ -3074,7 +3182,7 @@
         "web_search": null
       },
       "status": "UNVERIFIED",
-      "last_manual_verification": "2026-10-27",
+      "last_manual_verification": "2026-12-26",
       "operator_country": "Peru",
       "duplicate_of": null,
       "country_confidence": "verified",
@@ -3131,6 +3239,15 @@
             "https://theus.pe/"
           ],
           "note": "Publisher documents a card-free limited Free plan with 5-hour and 7-day windows. Desktop and CLI distribution do not verify a native Android app. Homepage returned HTTP 200; authenticated conversation remains untested."
+        },
+        "access_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "sources": [
+            "https://theus.pe/chat-theus/",
+            "https://chat.theus.pe/chat/",
+            "https://theus.pe/prueba/"
+          ],
+          "note": "Canonical URL now targets the publisher-linked chat. Browser rendered account access and linked a separate three-message guest trial; full Free use requires an account. Trial interface inspected without submitting a prompt. Historical landing URL: https://theus.pe/ . No successful conversation claimed."
         }
       }
     },
@@ -3660,6 +3777,13 @@
             "review_date": "2026-12-09",
             "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
             "note": "Google lists Search among Nano Banana 3 rollout surfaces. This is not a test of availability inside the tracked AI Mode experience or a new public chat service."
+          },
+          {
+            "model": "Gemini Helium",
+            "review_date": "2026-12-26",
+            "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "note": "Google limits the announced Helium AI Mode access to AI Pro/Ultra subscribers. This does not establish free AI Mode access to this model.",
+            "announcement_date": "2026-12-18"
           }
         ],
         "android_review": {
@@ -3755,7 +3879,8 @@
           "minimum_age": 18,
           "confirmed_launch_markets": [
             "US",
-            "GB"
+            "GB",
+            "BR"
           ],
           "peru_access": "unverified",
           "source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
@@ -3786,7 +3911,19 @@
             "additional_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
             "note": "Research publication is dated December 8; developer blog is dated December 7. Meta documents Muse Code and Meta Model API availability with promotional free use through December 15. This does not establish Ember 1.1 as the model serving the consumer Muse chat."
           }
-        ]
+        ],
+        "brazil_rollout_review": {
+          "review_date": "2026-12-26",
+          "source": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/",
+          "launch_date": "2026-12-03",
+          "article_update_date": "2026-12-16",
+          "note": "Meta confirms Brazil rollout and later Portuguese voice/avatar updates. Article dates distinguish launch from follow-up. Peru availability remains unverified."
+        },
+        "promotion_followup_2026_12_26": {
+          "review_date": "2026-12-26",
+          "source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+          "note": "The previously documented Ember 1.1 free developer promotion ended December 15 by its published schedule. Do not treat that expired promotion as ongoing free consumer access."
+        }
       }
     },
     {
@@ -3835,6 +3972,52 @@
             "https://openrouter.ai/chat"
           ],
           "note": "Official compatible-app directory lists third-party Android clients such as Chatbox. These are not a publisher-owned OpenRouter app and were not added as its native Android distribution."
+        }
+      }
+    },
+    {
+      "id": "pe-theus-talk",
+      "name": "Talk by Theus",
+      "url": "https://talk.theus.pe/",
+      "country": "Peru",
+      "country_es": "Perú",
+      "iso2": "PE",
+      "continent": "South America",
+      "service_type": "assistant",
+      "registration": "required",
+      "capabilities": {
+        "text": true,
+        "image": null,
+        "voice": null,
+        "files": null,
+        "web_search": null
+      },
+      "status": "UNVERIFIED",
+      "last_manual_verification": "2026-12-26",
+      "operator_country": "Peru",
+      "duplicate_of": null,
+      "country_confidence": "verified",
+      "provenance": {
+        "scope": "official_sources_and_browser_interface_review",
+        "review_date": "2026-12-26",
+        "sources": [
+          "https://theus.pe/talk/",
+          "https://talk.theus.pe/",
+          "https://talk.theus.pe/instalar/",
+          "https://theus.pe/ia-peruana/"
+        ],
+        "note": "Publisher documents a distinct consumer service with separate plans, limited free use and Spanish support. Browser reached its sign-in page; no prompt or login completed. Publisher identifies Lumen as its model; base model and training provenance remain unverified.",
+        "related_service": "pe-theus",
+        "minimum_age": 18,
+        "android_review": {
+          "review_date": "2026-12-26",
+          "result": "publisher_documented_pwa_installation",
+          "sources": [
+            "https://theus.pe/talk/",
+            "https://talk.theus.pe/instalar/",
+            "https://theus.pe/prueba/"
+          ],
+          "note": "Publisher links browser installation; install guide rendered. Guest-trial page labels native app stores as coming soon. No APK or device installation verified."
         }
       }
     }

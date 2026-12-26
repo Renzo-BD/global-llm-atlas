@@ -1,8 +1,8 @@
 {
   "project": "Global LLM Atlas",
   "dimension": "android",
-  "version": "0.12.0",
-  "released": "2026-12-09",
+  "version": "0.13.0",
+  "released": "2026-12-26",
   "methodology": "Only Android availability backed by an official product/store/download source is listed. A verification date records source review, not APK installation, a security audit, successful login or availability in every country. Absence means not independently verified, never unsupported. Related non-conversational companion apps are excluded from conversational access counts.",
   "entries": [
     {
@@ -31,7 +31,8 @@
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=com.deepseek.chat",
-      "verified": "2026-09-15"
+      "verified": "2026-12-26",
+      "note": "Official Google Play product/publisher pairing re-reviewed: DeepSeek. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
     },
     {
       "id": "cn-ernie",
@@ -45,7 +46,8 @@
       "status": "native",
       "distribution": "official-download",
       "url": "https://www.kimi.com/en/products/download",
-      "verified": "2026-09-15"
+      "verified": "2026-12-26",
+      "note": "Official Kimi download page and December 25 update confirm Android distribution. Source verification only; APK installation, signature, account and model selection untested."
     },
     {
       "id": "cn-manus",
@@ -80,8 +82,8 @@
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=ai.mistral.chat",
-      "verified": "2026-11-09",
-      "note": "Official ai.mistral.chat listing is now Vibe by Mistral (ex-Le Chat), published by MISTRAL AI, France. Stable Atlas ID retained. Source branding verified; APK installation, login and Peru availability not tested."
+      "verified": "2026-12-26",
+      "note": "Official Vibe by Mistral (ex-Le Chat) listing, published by Mistral AI; stable Atlas ID retained. Source re-reviewed December 26. APK installation, signature, account, regional entitlement and latest-model availability untested."
     },
     {
       "id": "jp-felo",
@@ -116,21 +118,24 @@
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
-      "verified": "2026-09-15"
+      "verified": "2026-12-26",
+      "note": "Official Google Play product/publisher pairing re-reviewed: OpenAI. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
     },
     {
       "id": "us-claude",
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
-      "verified": "2026-09-15"
+      "verified": "2026-12-26",
+      "note": "Official Google Play product/publisher pairing re-reviewed: Anthropic PBC. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
     },
     {
       "id": "us-gemini",
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
-      "verified": "2026-09-15"
+      "verified": "2026-12-26",
+      "note": "Official Google Play product/publisher pairing re-reviewed: Google LLC. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
     },
     {
       "id": "us-grok",
@@ -172,13 +177,6 @@
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?id=com.ai.venice",
-      "verified": "2026-09-15"
-    },
-    {
-      "id": "us-you-com",
-      "status": "native",
-      "distribution": "google-play",
-      "url": "https://play.google.com/store/apps/details?id=com.you.browser",
       "verified": "2026-09-15"
     },
     {
@@ -340,8 +338,16 @@
       "status": "native",
       "distribution": "google-play",
       "url": "https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura",
-      "verified": "2026-12-09",
-      "note": "Official US Google Play listing re-reviewed: Muse from Meta, Meta Platforms, Inc., package com.facebook.aura; listing updated December 5. Meta announces EU rollout December 7 for adults 18+. Source verification only; APK installation, signature, account and availability in Peru untested."
+      "verified": "2026-12-26",
+      "note": "Official Muse from Meta listing by Meta Platforms, Inc., package com.facebook.aura, re-reviewed December 26. Brazil rollout is documented separately in service provenance. APK installation, signature, login and availability in Peru untested."
+    },
+    {
+      "id": "pe-theus-talk",
+      "status": "pwa",
+      "distribution": "web-install",
+      "url": "https://talk.theus.pe/instalar/",
+      "verified": "2026-12-26",
+      "note": "Publisher-documented browser installation for phones, including Android web access. Install guide inspected on desktop. Native stores are described as coming soon. No APK or physical-device installation verified."
     }
   ]
 }

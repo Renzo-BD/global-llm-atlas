@@ -2,11 +2,11 @@
 
 > **Discover conversational AI around the world — country by country, with evidence instead of hype.**
 
-[![Version](https://img.shields.io/badge/version-v0.12.0-blue)](CHANGELOG.md)
-![Access points](https://img.shields.io/badge/access%20points-108-2ea44f)
-![Unique services](https://img.shields.io/badge/unique%20services-107-56d7c5)
+[![Version](https://img.shields.io/badge/version-v0.13.0-blue)](CHANGELOG.md)
+![Access points](https://img.shields.io/badge/access%20points-109-2ea44f)
+![Unique services](https://img.shields.io/badge/unique%20services-108-56d7c5)
 ![Countries](https://img.shields.io/badge/country%20associations-50-7b61ff)
-![Android apps](https://img.shields.io/badge/verified%20Android%20apps-42-3ddc84)
+![Android apps](https://img.shields.io/badge/verified%20Android%20apps-41-3ddc84)
 ![Maintenance](https://img.shields.io/badge/check-weekly-orange)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -31,21 +31,31 @@ Star Global LLM Atlas if you want to follow a dataset that aims to answer a dece
 
 > **Know a public conversational AI from a country we are missing?** Contributions with evidence are especially valuable.
 
-## 📍 Current snapshot — v0.12.0 + Android metadata
+## 📍 Current snapshot — v0.13.0 + Android metadata
 
 | Metric | Current dataset |
 |---|---:|
-| Access points | **108** (including 42 unverified candidates) |
-| Unique services | **107** (including 42 unverified candidates) |
+| Access points | **109** (including 43 unverified candidates) |
+| Unique services | **108** (including 43 unverified candidates) |
 | Country/project associations | **50** |
-| Verified native/regional Android apps | **42** |
-| Installable-web/PWA Android experiences | **1 unique service** |
+| Verified native/regional Android apps | **41** |
+| Installable-web/PWA Android experiences | **2 unique services** |
 | Integrated Android access | **2** (Duck.ai in DuckDuckGo and AI Mode in Google) |
 
 The canonical service metadata includes service type, registration, text/image/voice/files/web-search capabilities, operator country, duplicate relationships, country confidence and provenance. A `null` capability means **not independently verified** — never “unsupported” by default.
 
 Android metadata follows the same uncertainty rule. Absence from `data/android.json` means **not independently verified**, not that Android support has been disproven.
 
+
+### v0.13.0 — December 26 evidence review
+
+**Talk by Theus (Peru)** joins as **UNVERIFIED** after source and sign-in-interface review. Its publisher-documented web installation adds a PWA record. **Theus Chat** now links directly to its chat entry. The separate Peru watchlist grows to **17** with **Lumen**, whose training provenance remains unverified.
+
+Updated announcements cover Claude 5.6, Gemini Helium and its agent, GPT-6.3 Astra / Live 1.2, DeepSeek Flash 1214, Kimi K3.2 Flash, Mistral 5 and Muse in Brazil. Announcements do not constitute independent model or feature tests.
+
+All **108 prior web URLs and 46 prior Android URLs** received transport checks. The previous You.com Play URL returned 404 and displayed Not Found in the browser; its historical record is preserved in the report and excluded from current Android metadata. The snapshot now has **41 native/regional listings**, **2 unique PWAs** and **2 integrated services**. No new successful conversation or APK installation is claimed.
+
+[Read the December 26 review and complete web/Android audit](reports/curation-v0.13.0-2026-12-26.md).
 
 ### v0.12.0 — December 9 evidence review
 

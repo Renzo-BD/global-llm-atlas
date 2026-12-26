@@ -2,28 +2,27 @@ id,status,distribution,url,verified,note
 at-comfyai,native,google-play,https://play.google.com/store/apps/details?id=de.comfyai,2026-09-15,
 br-maritaca,native,google-play,https://play.google.com/store/apps/details?id=com.maritaca.app,2026-09-15,
 bg-bggpt,native,google-play,https://play.google.com/store/apps/details?id=com.insait.bggpt,2026-09-15,
-cn-deepseek,native,google-play,https://play.google.com/store/apps/details?id=com.deepseek.chat,2026-09-15,
+cn-deepseek,native,google-play,https://play.google.com/store/apps/details?id=com.deepseek.chat,2026-12-26,"Official Google Play product/publisher pairing re-reviewed: DeepSeek. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
 cn-ernie,regional,official-regional,https://ernie.baidu.com/,2026-09-15,
-cn-kimi-ai,native,official-download,https://www.kimi.com/en/products/download,2026-09-15,
+cn-kimi-ai,native,official-download,https://www.kimi.com/en/products/download,2026-12-26,"Official Kimi download page and December 25 update confirm Android distribution. Source verification only; APK installation, signature, account and model selection untested."
 cn-manus,native,google-play,https://play.google.com/store/apps/details?id=tech.butterfly.app,2026-09-15,
 cn-minimax,native,official-download,https://chat.minimax.io/download,2026-09-15,
 cn-qwen,native,google-play,https://play.google.com/store/apps/details?id=com.tongyi.intl,2026-09-15,
 es-luzia,native,google-play,https://play.google.com/store/apps/details?id=co.thewordlab.luzia,2026-09-15,
-fr-le-chat,native,google-play,https://play.google.com/store/apps/details?id=ai.mistral.chat,2026-11-09,"Official ai.mistral.chat listing is now Vibe by Mistral (ex-Le Chat), published by MISTRAL AI, France. Stable Atlas ID retained. Source branding verified; APK installation, login and Peru availability not tested."
+fr-le-chat,native,google-play,https://play.google.com/store/apps/details?id=ai.mistral.chat,2026-12-26,"Official Vibe by Mistral (ex-Le Chat) listing, published by Mistral AI; stable Atlas ID retained. Source re-reviewed December 26. APK installation, signature, account, regional entitlement and latest-model availability untested."
 jp-felo,native,google-play,https://play.google.com/store/apps/details?id=ai.felo.search,2026-09-15,
 ru-alice-yandex,native,google-play,https://play.google.com/store/apps/details?id=com.yandex.aliceapp,2026-09-15,
 ru-gigachat,regional,rustore,https://www.rustore.ru/catalog/app/com.sdkit.search.app,2026-09-15,
 ch-lumo,native,google-play,https://play.google.com/store/apps/details?id=me.proton.android.lumo,2026-09-15,
-us-chatgpt,native,google-play,https://play.google.com/store/apps/details?id=com.openai.chatgpt,2026-09-15,
-us-claude,native,google-play,https://play.google.com/store/apps/details?id=com.anthropic.claude,2026-09-15,
-us-gemini,native,google-play,https://play.google.com/store/apps/details?id=com.google.android.apps.bard,2026-09-15,
+us-chatgpt,native,google-play,https://play.google.com/store/apps/details?id=com.openai.chatgpt,2026-12-26,"Official Google Play product/publisher pairing re-reviewed: OpenAI. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
+us-claude,native,google-play,https://play.google.com/store/apps/details?id=com.anthropic.claude,2026-12-26,"Official Google Play product/publisher pairing re-reviewed: Anthropic PBC. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
+us-gemini,native,google-play,https://play.google.com/store/apps/details?id=com.google.android.apps.bard,2026-12-26,"Official Google Play product/publisher pairing re-reviewed: Google LLC. Source verification only; APK installation, signature, login, regional entitlement and latest-model availability untested."
 us-grok,native,google-play,https://play.google.com/store/apps/details?id=ai.x.grok,2026-09-15,
 us-meta-ai,native,google-play,https://play.google.com/store/apps/details?id=com.facebook.stella,2026-09-15,
 us-notebooklm,native,google-play,https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind,2026-09-15,
 us-perplexity,native,google-play,https://play.google.com/store/apps/details?id=ai.perplexity.app.android,2026-09-15,
 us-pi,native,google-play,https://play.google.com/store/apps/details?id=ai.inflection.pi,2026-09-15,
 us-venice,native,google-play,https://play.google.com/store/apps/details?id=com.ai.venice,2026-09-15,
-us-you-com,native,google-play,https://play.google.com/store/apps/details?id=com.you.browser,2026-09-15,
 de-textcortex,pwa,web-install,https://app.textcortex.com/c,2026-09-15,Installable mobile web experience; not counted as a native Android app.
 us-textcortex,pwa,web-install,https://app.textcortex.com/user/dashboard/chat,2026-09-15,Duplicate access point for the same TextCortex service.
 kr-wrtn,native,google-play,https://play.google.com/store/apps/details?id=com.wrtn.app,2026-10-02,
@@ -44,4 +43,5 @@ et-addisgpt,native,google-play,https://play.google.com/store/apps/details?id=com
 qa-fanar,native,google-play,https://play.google.com/store/apps/details?id=com.fanarmobile,2026-11-09,"Google Play lists Hamad Bin Khalifa University in Qatar and links fanar.qa. Package com.fanarmobile matches the official service. Installation, APK signature, login and availability in Peru not tested."
 us-poe,native,google-play,https://play.google.com/store/apps/details?id=com.poe.android,2026-11-09,"Official download page advertises Android; Google Play package com.poe.android identifies Quora, Inc., United States and links poe.com. No installation, APK extraction or Peru availability test."
 us-google-search-ai-mode,integrated,google-play,https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox,2026-11-13,Google Search Help documents AI Mode within the Google app by Google LLC. Store and integration documentation reviewed. Installation and account access were not tested.
-us-meta-muse,native,google-play,https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura,2026-12-09,"Official US Google Play listing re-reviewed: Muse from Meta, Meta Platforms, Inc., package com.facebook.aura; listing updated December 5. Meta announces EU rollout December 7 for adults 18+. Source verification only; APK installation, signature, account and availability in Peru untested."
+us-meta-muse,native,google-play,https://play.google.com/store/apps/details?gl=US&id=com.facebook.aura,2026-12-26,"Official Muse from Meta listing by Meta Platforms, Inc., package com.facebook.aura, re-reviewed December 26. Brazil rollout is documented separately in service provenance. APK installation, signature, login and availability in Peru untested."
+pe-theus-talk,pwa,web-install,https://talk.theus.pe/instalar/,2026-12-26,"Publisher-documented browser installation for phones, including Android web access. Install guide inspected on desktop. Native stores are described as coming soon. No APK or physical-device installation verified."

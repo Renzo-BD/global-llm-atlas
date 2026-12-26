@@ -1,9 +1,9 @@
 {
   "project": "Global LLM Atlas",
   "dimension": "peru-research-watchlist",
-  "version": "0.12.0",
-  "reviewed": "2026-12-09",
-  "scope_note": "Peru-associated research and institutional deployments tracked outside main access-point counts. December 9 follows up RIMAI, Jeimy, Theus and CatIA. Sixteen watchlist records are retained; this review did not establish another qualifying public free chat or a Peruvian foundation-model training claim.",
+  "version": "0.13.0",
+  "reviewed": "2026-12-26",
+  "scope_note": "December 26 adds the publisher-described Lumen model to the separate Peru provenance watchlist (17 records). Talk is counted as a service in the main catalog. Lumen training origin and base model remain unverified; no additional foundation-model access point is inferred.",
   "entries": [
     {
       "id": "pe-yachay-slm-research",
@@ -276,6 +276,20 @@
         "source": "https://medialab.unmsm.edu.pe/articulos/rimai-asistente-conversacional-con-inteligencia-artificial-para-informacion-electoral-en-quechua/",
         "note": "UNMSM source reviewed again. It describes an electoral communication support tool. A public chat endpoint, underlying model identity and attributable Android distribution remain unverified."
       }
+    },
+    {
+      "id": "pe-lumen-theus",
+      "name": "Lumen (Theus; publisher-described model)",
+      "association": "Peru; Theus / Ad Astra Technology S.A.C.",
+      "url": "https://theus.pe/talk/",
+      "type": "publisher-described-model",
+      "assessment": "Provider identifies Lumen as the model used by Talk and says it runs on its servers. Base model, architecture, weights and independent training evidence were not established.",
+      "catalog_decision": "watchlist_only_model_provenance_pending_service_counted_as_pe_theus_talk",
+      "sources": [
+        "https://theus.pe/talk/",
+        "https://theus.pe/ia-peruana/"
+      ],
+      "review_date": "2026-12-26"
     }
   ]
 }
